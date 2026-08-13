@@ -1,0 +1,24 @@
+# --- Environment / secrets ---
+.env
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+venv/
+env/
+.venv/
+*.egg-info/
+
+# --- User data / generated at runtime ---
+documents/*.pdf
+!documents/.gitkeep
+
+data/chroma_db/
+data/ingested_files.json
+data/_temp_input.wav
+
+# --- OS / editor junk ---
+.DS_Store
+.vscode/
+.idea/
